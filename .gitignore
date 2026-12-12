@@ -1,0 +1,5 @@
+/*.pl
+!/config.pl
+/*.json
+/tools/
+/t/extract_*.t
